@@ -15,7 +15,7 @@
   <div class="splash" id="splash">
   <div class="splash-logo">💸</div>
   <h1>MoneyMove</h1>
-  <p>Move Your Money</p>
+  <p>จัดการเงินของคุณ</p>
 </div>
 
 <div class="app">
@@ -36,7 +36,7 @@
       </div>
       <div class="health-score">
         <span id="healthScore">95</span>
-        <small>Score</small>
+        <small>คะแนน</small>
       </div>
     </div>
 
@@ -76,10 +76,9 @@
   </section>
 
   <section class="quick-actions">
-    <button onclick="openAdd()">➕<span>เพิ่ม</span></button>
-    <button onclick="openSheet('walletSheet')">💳<span>Wallet</span></button>
-    <button onclick="openSheet('categoryBudgetSheet')">🍔<span>Budget</span></button>
-    <button onclick="openSheet('goalSheet')">🎯<span>Goal</span></button>
+    <button onclick="openSheet('walletSheet')">💳<span>กระเป๋าเงิน</span></button>
+    <button onclick="openSheet('categoryBudgetSheet')">🍔<span>งบรายหมวด</span></button>
+    <button onclick="openSheet('goalSheet')">🎯<span>เป้าหมาย</span></button>
   </section>
 
   <section class="period-tabs">
@@ -109,7 +108,7 @@
   </section>
 
   <section class="coach-card">
-    <p>💡 Money Coach</p>
+    <p>💡 ผู้ช่วยการเงิน</p>
     <h3 id="coach">เริ่มบันทึกรายการแรกของคุณได้เลย</h3>
   </section>
 
@@ -145,11 +144,11 @@
   <div id="list" class="transaction-list"></div>
 
   <nav class="bottom-nav">
-    <button onclick="setPeriod('day')" class="active">🏠<span>Home</span></button>
-    <button onclick="setPeriod('month')">📊<span>Report</span></button>
+    <button onclick="setPeriod('day')" class="active">🏠<span>หน้าหลัก</span></button>
+    <button onclick="setPeriod('month')">📊<span>รายงาน</span></button>
     <button class="main-add" onclick="openAdd()">＋</button>
-    <button onclick="openSheet('categoryBudgetSheet')">🍔<span>Budget</span></button>
-    <button onclick="openSheet('profileSheet')">👤<span>Profile</span></button>
+    <button onclick="openSheet('categoryBudgetSheet')">🍔<span>งบประมาณ</span></button>
+    <button onclick="openSheet('profileSheet')">👤<span>โปรไฟล์</span></button>
   </nav>
 
 </div>
@@ -183,9 +182,9 @@
     <option>อื่น ๆ</option>
   </select>
 
-  <input id="detail" placeholder="รายละเอียด เช่น KFC / เงินเดือน">
-  <input id="amount" type="number" placeholder="จำนวนเงิน">
-  <textarea id="note" placeholder="โน้ตเพิ่มเติม"></textarea>
+  <input id="detail" placeholder="รายละเอียด (ไม่บังคับ)">
+  <input id="amount" type="number" placeholder="จำนวนเงิน *" inputmode="decimal">
+  <textarea id="note" placeholder="โน้ตเพิ่มเติม (ไม่บังคับ)"></textarea>
 
   <button class="save-btn" onclick="saveTransaction()">บันทึก</button>
 </section>
@@ -248,7 +247,7 @@
   </select>
 
   <input id="walletName" placeholder="ชื่อกระเป๋า เช่น KBank / เงินสด">
-  <button class="save-btn" onclick="addWallet()">เพิ่ม Wallet</button>
+  <button class="save-btn" onclick="addWallet()">เพิ่มกระเป๋าเงิน</button>
 
   <div id="walletList"></div>
 </section>

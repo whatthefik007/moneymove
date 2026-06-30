@@ -163,19 +163,21 @@ function saveTransaction() {
   const time = document.getElementById("time").value;
   const wallet = document.getElementById("walletSelect").value;
   const category = document.getElementById("category").value;
-  const detail = document.getElementById("detail").value.trim();
+  let detail = document.getElementById("detail").value.trim();
   const amount = Number(document.getElementById("amount").value);
   const note = document.getElementById("note").value.trim();
 
-  if (!date || !detail || amount <= 0) {
-    alert("กรุณากรอกข้อมูลให้ครบก่อนนะครับ");
+  if (!amount || amount <= 0) {
+    alert("กรุณากรอกจำนวนเงินให้ถูกต้อง");
     return;
   }
+
+  if (!detail) detail = category;
 
   const data = {
     id: editId ? Number(editId) : Date.now(),
     type: currentType,
-    date,
+    date: date || today(),
     time,
     wallet,
     category,
